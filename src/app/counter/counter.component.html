@@ -1,0 +1,22 @@
+<div class="container">
+  <h2>Simple Counter</h2>
+
+  <h1>{{ count }}</h1>
+
+  <div class="buttons">
+    <button (click)="increment()">+</button>
+    <button (click)="decrement()">-</button>
+    <button (click)="reset()">Reset</button>
+  </div>
+
+  <hr>
+
+  <h3>History</h3>
+  <button (click)="clearHistory()" [disabled]="history.length === 0">Clear History</button>
+
+  <ol>
+    <li *ngFor="let item of history; let i = index">
+      Step {{ i + 1 }} — Value: {{ item }}
+    </li>
+  </ol>
+</div>
